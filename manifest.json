@@ -1,0 +1,529 @@
+{
+  "schema": 1,
+  "repository": "yogitomymmc/NuvioDrop",
+  "provenance": "Recovered local NuvioDrop artifacts; original publication dates are not reconstructed",
+  "releases": [
+    {
+      "tag": "archive-concept",
+      "platform": "Design",
+      "version": "concept",
+      "title": "Истоки NuvioDrop — архитектура и визуальная концепция",
+      "summary": "Технический отчёт этапа 1 датирован 12 декабря 2026 года. Сохранены также позднейшие статичные и анимированные материалы концепции. Это материалы разработки, а не установочные сборки.",
+      "assets": [
+        {
+          "name": "NuvioDrop-Stage-1.md",
+          "bytes": 29971,
+          "sha256": "11fa8358b1c5dee0b57742e4b08519317f11c3fe4ee43c7a7946e7d67b42f9f3",
+          "source": "outputs/NuvioDrop-Stage-1.md"
+        },
+        {
+          "name": "NuvioDrop-Laptop-iPhone-Transfer-static.png",
+          "bytes": 985779,
+          "sha256": "cf2b9c9a971d7a82301cc697a245ef34fa18261e00c48407fb636f8b14fda1b4",
+          "source": "outputs/NuvioDrop-Laptop-iPhone-Transfer-static.png"
+        },
+        {
+          "name": "NuvioDrop-Laptop-iPhone-Transfer-prompt.txt",
+          "bytes": 2001,
+          "sha256": "ce92861ca94a3733d495b5ca168f561c0773f6095d74c6d1605a206c111272f0",
+          "source": "outputs/NuvioDrop-Laptop-iPhone-Transfer-prompt.txt"
+        },
+        {
+          "name": "NuvioDrop-Transfer-static.png",
+          "bytes": 779573,
+          "sha256": "c72b5ea0975bbda49b59e9f2d2a30ea4a9e579ab7ca8b44732da41175d91224d",
+          "source": "outputs/NuvioDrop-Transfer-static.png"
+        },
+        {
+          "name": "NuvioDrop-Preparation-animated.gif",
+          "bytes": 2762271,
+          "sha256": "7431991799fe323916dc5d50aefb6a7344c966473cca3d58f1e579a86684cb98",
+          "source": "outputs/NuvioDrop-Preparation-animated.gif"
+        },
+        {
+          "name": "NuvioDrop-Preparation-animated.webp",
+          "bytes": 317530,
+          "sha256": "f8de13f4a9b7e1698409a045003af2e3868d46721a37dcd2bc782921836c4a9c",
+          "source": "outputs/NuvioDrop-Preparation-animated.webp"
+        }
+      ]
+    },
+    {
+      "tag": "windows-v0.6.0",
+      "platform": "Windows",
+      "version": "0.6.0",
+      "title": "Windows 0.6.0 — ранний приёмник",
+      "summary": "Самая ранняя сохранившаяся Windows-сборка. Номер подтверждён метаданными EXE. Архив собран из сохранившейся папки preview; недостающие файлы и исходники не реконструировались. Это историческая сборка с внешними зависимостями.",
+      "assets": [
+        {
+          "name": "NuvioDrop-Windows-0.6.0-archive.zip",
+          "bytes": 8410018,
+          "sha256": "e17d4567f63f2f631cb68fe1f4b0db44f55b57e708cff49606b3934531799bfc",
+          "source": "outputs/NuvioDrop-Windows-0.6.0-archive.zip"
+        }
+      ]
+    },
+    {
+      "tag": "windows-v0.6.1",
+      "platform": "Windows",
+      "version": "0.6.1",
+      "title": "Windows 0.6.1 — ранние сборки и исходники",
+      "summary": "Версия подтверждена EXE и проектом C#. Общий архив Source содержит также iOS-клиент 0.6.0. Сохранены исходные варианты упаковки.",
+      "assets": [
+        {
+          "name": "NuvioDrop-Windows-0.6.1-archive.zip",
+          "bytes": 8412313,
+          "sha256": "40b852df0bcab7bdbbfbdaa90435213c9d73be5d2ce143134d5dfb422cc16b7d",
+          "source": "outputs/NuvioDrop-Windows-0.6.1-archive.zip"
+        },
+        {
+          "name": "NuvioDrop-Windows.zip",
+          "bytes": 11091429,
+          "sha256": "4bcc7396bf1ea045be051d1b19528e1b5aa62cbcb086b84889094f4fe2802f71",
+          "source": "outputs/NuvioDrop-Windows.zip"
+        },
+        {
+          "name": "NuvioDrop-Source.zip",
+          "bytes": 2674705,
+          "sha256": "c4aa71eea6abf41ff25d890190a2ad23da5c32a597102e70b45be2777a78fcb1",
+          "source": "outputs/NuvioDrop-Source.zip"
+        }
+      ]
+    },
+    {
+      "tag": "windows-v0.7.0",
+      "platform": "Windows",
+      "version": "0.7.0",
+      "title": "Windows 0.7.0 — промежуточный выпуск WPF",
+      "summary": "Сохранившаяся сборка WPF. Версия подтверждена метаданными EXE. Отдельный снимок исходников именно этого выпуска не найден.",
+      "assets": [
+        {
+          "name": "NuvioDrop-Windows-0.7.0.zip",
+          "bytes": 8072624,
+          "sha256": "6c9eb7903adb798c3757feda2e1f89a7ff38e51a55217cc333a7afca996e64af",
+          "source": "outputs/NuvioDrop-Windows-0.7.0.zip"
+        }
+      ]
+    },
+    {
+      "tag": "windows-v0.7.1",
+      "platform": "Windows",
+      "version": "0.7.1",
+      "title": "Windows 0.7.1 — поиск Android в локальной сети",
+      "summary": "В README этого выпуска описан резервный поиск Android через UDP 43870 наряду с Bonjour. Версия подтверждена метаданными EXE.",
+      "assets": [
+        {
+          "name": "NuvioDrop-Windows-0.7.1.zip",
+          "bytes": 8075381,
+          "sha256": "af8ca34ff94dc5c5dfe1aa749c0e73d99b80bd54f71c500e9a78f0caf591129d",
+          "source": "outputs/NuvioDrop-Windows-0.7.1.zip"
+        }
+      ]
+    },
+    {
+      "tag": "windows-v0.8.0",
+      "platform": "Windows",
+      "version": "0.8.0",
+      "title": "Windows 0.8.0 — отправка с компьютера на телефон",
+      "summary": "В этом выпуске описана обратная передача на iPhone и Android: Receive files → Ready to receive, выбор телефона на ПК и подтверждение на телефоне. Версия подтверждена метаданными EXE.",
+      "assets": [
+        {
+          "name": "NuvioDrop-Windows-0.8.0.zip",
+          "bytes": 8095122,
+          "sha256": "4dcf8244c655777a0eff36788904a88219298b8f67c57e1b21e073c97da56bc5",
+          "source": "outputs/NuvioDrop-Windows-0.8.0.zip"
+        }
+      ]
+    },
+    {
+      "tag": "windows-v0.9.0",
+      "platform": "Windows",
+      "version": "0.9.0",
+      "title": "Windows 0.9.0 — главное окно WinUI",
+      "summary": "Переход главного окна на WinUI 3, боковая навигация и отдельный процесс анимации. Сохранены переносимая сборка и соответствующий архив исходников.",
+      "assets": [
+        {
+          "name": "NuvioDrop-Windows-0.9.0-WinUI.zip",
+          "bytes": 60972553,
+          "sha256": "fbe70021ed7db3104db74ef20b88a1b439186b84daa9ee21e461f214e7004735",
+          "source": "outputs/NuvioDrop-Windows-0.9.0-WinUI.zip"
+        },
+        {
+          "name": "NuvioDrop-Windows-0.9.0-WinUI-source.zip",
+          "bytes": 2056151,
+          "sha256": "1d776ea97150fdc0f640d10563e05f58914b9879c15dfc96a96dd9740d420418",
+          "source": "outputs/NuvioDrop-Windows-0.9.0-WinUI-source.zip"
+        }
+      ]
+    },
+    {
+      "tag": "windows-v0.9.1",
+      "platform": "Windows",
+      "version": "0.9.1",
+      "title": "Windows 0.9.1 — установщик и собственное оформление Setup",
+      "summary": "Сохранены два варианта установщика одной версии: стандартный Inno Setup и собственное окно NuvioDrop с изображением ноутбука и телефона, реальными процентами и отменой. NuvioDrop-Setup.exe — исходное имя кастомного установщика. Исходники обоих вариантов приложены отдельно.",
+      "assets": [
+        {
+          "name": "NuvioDrop-Setup-0.9.1-x64.exe",
+          "bytes": 148297329,
+          "sha256": "013cf4a23e3e1ad253780e3ceb1de542ffafdf06b547464d07fb0b597db7e6d1",
+          "source": "outputs/NuvioDrop-Setup-0.9.1-x64.exe"
+        },
+        {
+          "name": "NuvioDrop-Setup.exe",
+          "bytes": 214381425,
+          "sha256": "a233eacc969a7d464f32f12a6705893a0e2038df07b29197a0e28016f4801f05",
+          "source": "outputs/NuvioDrop-Setup.exe"
+        },
+        {
+          "name": "NuvioDrop-Windows-0.9.1-Installer-source.zip",
+          "bytes": 2074393,
+          "sha256": "8d3c36b41f49d5de405e0502ba29de2b8390bcf1f7306c6130e11abb30fbda3f",
+          "source": "outputs/NuvioDrop-Windows-0.9.1-Installer-source.zip"
+        },
+        {
+          "name": "NuvioDrop-Windows-0.9.1-Custom-Installer-source.zip",
+          "bytes": 3279348,
+          "sha256": "bc1a8f240c8afa8bfc2c8b94faf6e9d21159062a7b8497144e4b5951fa0c1440",
+          "source": "outputs/NuvioDrop-Windows-0.9.1-Custom-Installer-source.zip"
+        },
+        {
+          "name": "NuvioDrop-Custom-Installer.png",
+          "bytes": 224612,
+          "sha256": "ebc4ae37fa15c590754cd1c519ca6e8ff5daee06a70bc3f967ef9c55c8f0962e",
+          "source": "outputs/NuvioDrop-Custom-Installer.png"
+        }
+      ]
+    },
+    {
+      "tag": "windows-v0.9.2",
+      "platform": "Windows",
+      "version": "0.9.2",
+      "title": "Windows 0.9.2 — отправка через левый край экрана",
+      "summary": "Появилась зона отправки файлов с рабочего стола и из Проводника у левого края. При одном готовом телефоне предложение отправляется автоматически; при нескольких нужен выбор. Сохранены установщик, самостоятельная portable-сборка и исходники.",
+      "assets": [
+        {
+          "name": "NuvioDrop-Setup-0.9.2-Custom-x64.exe",
+          "bytes": 214262641,
+          "sha256": "edf94409f61ec608b8e7df7c8232a5ea3e977c01988ce8b503d8d9be2c186d2b",
+          "source": "outputs/NuvioDrop-Setup-0.9.2-Custom-x64.exe"
+        },
+        {
+          "name": "NuvioDrop-Windows-0.9.2-Portable-x64.zip",
+          "bytes": 214878973,
+          "sha256": "85593e22b2f82dc185b545919541ede77fb6fe043e47eea2bb1800f412dd4291",
+          "source": "outputs/NuvioDrop-Windows-0.9.2-Portable-x64.zip"
+        },
+        {
+          "name": "NuvioDrop-Windows-0.9.2-source.zip",
+          "bytes": 3292040,
+          "sha256": "b96021861aace5c174a503c8476bea73a6e13d3ba28a708a2de1573e7ad30f1e",
+          "source": "outputs/NuvioDrop-Windows-0.9.2-source.zip"
+        },
+        {
+          "name": "NuvioDrop-Setup-0.9.2-preview.png",
+          "bytes": 224612,
+          "sha256": "ebc4ae37fa15c590754cd1c519ca6e8ff5daee06a70bc3f967ef9c55c8f0962e",
+          "source": "outputs/NuvioDrop-Setup-0.9.2-preview.png"
+        }
+      ]
+    },
+    {
+      "tag": "windows-v0.9.3",
+      "platform": "Windows",
+      "version": "0.9.3",
+      "title": "Windows 0.9.3 — парящая карточка отправки",
+      "summary": "Зона у края стала компактной карточкой со скруглениями, тенью, прозрачным окружением, счётчиком файлов, плавным появлением и подсветкой. Portable включает среды выполнения. Сохранены готовая сборка, исходники и два вида карточки.",
+      "assets": [
+        {
+          "name": "NuvioDrop-Windows-0.9.3-Portable-x64.zip",
+          "bytes": 214883731,
+          "sha256": "3c09f6296bdf73f0039e830a63fc20defb41c7058f0b2d41a3e902e7b18c14a9",
+          "source": "outputs/NuvioDrop-Windows-0.9.3-Portable-x64.zip"
+        },
+        {
+          "name": "NuvioDrop-Windows-0.9.3-source.zip",
+          "bytes": 3297230,
+          "sha256": "194f8af96f55da79289b807746f15e6f4e7ad746fb5306d66b3b4e4e140cc50b",
+          "source": "outputs/NuvioDrop-Windows-0.9.3-source.zip"
+        },
+        {
+          "name": "NuvioDrop-Edge-Ready.png",
+          "bytes": 45593,
+          "sha256": "58d0c6d97ba74fc87eff19915533e2e44e8c888392cf02a9783d43955950b214",
+          "source": "outputs/NuvioDrop-Edge-Ready.png"
+        },
+        {
+          "name": "NuvioDrop-Edge-Hover.png",
+          "bytes": 49170,
+          "sha256": "2e0d8d4d91311b8ca620d56d53c367720f1f862f8597bd537840ed3bf4e5e8d2",
+          "source": "outputs/NuvioDrop-Edge-Hover.png"
+        }
+      ]
+    },
+    {
+      "tag": "ios-v0.6.0",
+      "platform": "iOS",
+      "version": "0.6.0",
+      "title": "iOS 0.6.0 — ранний SwiftUI-клиент и комплекты для Mac",
+      "summary": "В сохранившихся проектах Xcode MARKETING_VERSION равна 0.6.0. README комплекта Ventura местами обозначает его как 0.5 — это противоречие сохранено, отдельная подтверждённая IPA 0.5 не найдена. Архивы Mac и Ventura относятся к сборке приложения для iPhone на Mac, а не к нативному приёмнику macOS. Сохранены варианты исходников, патчи и анимационные ресурсы. Готовых IPA в локальном архиве нет.",
+      "assets": [
+        {
+          "name": "NuvioDrop-iOS-source.zip",
+          "bytes": 1467638,
+          "sha256": "2ce9f4db3d4773facd38e6b169f24f210f30d7ac84a35ffb5162a55f7e6f0304",
+          "source": "outputs/NuvioDrop-iOS-source.zip"
+        },
+        {
+          "name": "NuvioDrop-iOS-Windows.zip",
+          "bytes": 1471037,
+          "sha256": "d1fe56297d70dd97255cfce277c71ec1453b7af8b5f359742b1523cc253e4a94",
+          "source": "outputs/NuvioDrop-iOS-Windows.zip"
+        },
+        {
+          "name": "NuvioDrop-iOS.zip",
+          "bytes": 3486452,
+          "sha256": "7eb048637a8acbde459d223522210a1f353ddef4d2959d8b34443da817d63ec5",
+          "source": "outputs/NuvioDrop-iOS.zip"
+        },
+        {
+          "name": "NuvioDrop-Mac.zip",
+          "bytes": 1470234,
+          "sha256": "4b048f70ea17c51fc1e4beeee227b3793f705259879a4732390a6b3e1ce52813",
+          "source": "outputs/NuvioDrop-Mac.zip"
+        },
+        {
+          "name": "NuvioDrop-Ventura.zip",
+          "bytes": 1470969,
+          "sha256": "f70b35fb0f23846921c55153ee57c91559cf58924ddc15adf391db439016af74",
+          "source": "outputs/NuvioDrop-Ventura.zip"
+        },
+        {
+          "name": "NuvioDrop-iOS-Mac-support.zip",
+          "bytes": 1471387,
+          "sha256": "4f292d15eff3d0a9a13c6d9825796c006805236ebe9943297ea3bef85de63cb3",
+          "source": "outputs/NuvioDrop-iOS-Mac-support.zip"
+        },
+        {
+          "name": "NuvioDrop-Animations.zip",
+          "bytes": 1457468,
+          "sha256": "592e61948e563b77db3c194c97441af79afeb758918ec227c71294d140a66a83",
+          "source": "outputs/NuvioDrop-Animations.zip"
+        },
+        {
+          "name": "NuvioDrop-06-update.tar.gz",
+          "bytes": 14367,
+          "sha256": "f85ac208f80bd010ab771205cc1464c0be723f8dd1e30cadd1747e0510dd4eab",
+          "source": "outputs/NuvioDrop-06-update.tar.gz"
+        }
+      ]
+    },
+    {
+      "tag": "ios-v0.7.0",
+      "platform": "iOS",
+      "version": "0.7.0",
+      "title": "iOS 0.7.0 — архив исходников",
+      "summary": "Номер подтверждён MARKETING_VERSION в проекте Xcode. Сохранились исходники; готовая IPA именно этого выпуска не найдена.",
+      "assets": [
+        {
+          "name": "NuvioDrop-iOS-0.7.0-source.zip",
+          "bytes": 1471823,
+          "sha256": "842049047f33e2b80a82007768c432f9d9da9dbde1ec8aad721769086c229837",
+          "source": "outputs/NuvioDrop-iOS-0.7.0-source.zip"
+        }
+      ]
+    },
+    {
+      "tag": "ios-v0.8.0",
+      "platform": "iOS",
+      "version": "0.8.0",
+      "title": "iOS 0.8.0 — передача в обоих направлениях",
+      "summary": "Снимок SwiftUI-клиента с режимом Receive files и обратной передачей с компьютера. Версия подтверждена проектом Xcode. Сохранились исходники.",
+      "assets": [
+        {
+          "name": "NuvioDrop-iOS-0.8.0-source.zip",
+          "bytes": 1476597,
+          "sha256": "3ea7f5677edda764949c237804facbe1a1227c1031acb453fb9599ec0c04e50a",
+          "source": "outputs/NuvioDrop-iOS-0.8.0-source.zip"
+        }
+      ]
+    },
+    {
+      "tag": "ios-v0.8.1",
+      "platform": "iOS",
+      "version": "0.8.1",
+      "title": "iOS 0.8.1 — последний сохранившийся снимок iPhone",
+      "summary": "Сохранился архив исходников. Номер подтверждён проектом Xcode. Отдельный подробный changelog этого исправления не восстановлен; готовая IPA в локальном архиве не найдена.",
+      "assets": [
+        {
+          "name": "NuvioDrop-iOS-0.8.1-source.zip",
+          "bytes": 1322779,
+          "sha256": "dc319bee89ce073bd0de9dd91941934ca0b19f95a62c0e3e0c9e4463e3d23b13",
+          "source": "outputs/NuvioDrop-iOS-0.8.1-source.zip"
+        }
+      ]
+    },
+    {
+      "tag": "macos-v0.1.3",
+      "platform": "macOS",
+      "version": "0.1.3",
+      "title": "macOS 0.1.3 — ранний приёмник для Ventura",
+      "summary": "Самый ранний найденный нативный комплект macOS. Номер 0.1.3 подтверждён Info.plist. Содержит исходники и средства сборки для Intel; готовый DMG в локальном архиве не найден.",
+      "assets": [
+        {
+          "name": "NuvioDrop-for-macOS-Intel.zip",
+          "bytes": 3153656,
+          "sha256": "d07abd3c1cc25f8f7c56f85f2e5b37d347f38ed62c11de912d77c498727ca2a2",
+          "source": "outputs/NuvioDrop-for-macOS-Intel.zip"
+        }
+      ]
+    },
+    {
+      "tag": "macos-v0.2.0",
+      "platform": "macOS",
+      "version": "0.2.0",
+      "title": "macOS 0.2.0 — приёмник и отправка на телефон",
+      "summary": "Сохранившийся комплект исходников для Intel Mac с macOS Ventura. Номер подтверждён Info.plist. Для сборки предназначен Build.command из архива.",
+      "assets": [
+        {
+          "name": "NuvioDrop-macOS-0.2.0-Intel-source.zip",
+          "bytes": 6238212,
+          "sha256": "1d1f9cad89c73779080d74bbc88b99e145abeb613bf025abfc0f5db444e115c4",
+          "source": "outputs/NuvioDrop-macOS-0.2.0-Intel-source.zip"
+        }
+      ]
+    },
+    {
+      "tag": "macos-v0.3.0",
+      "platform": "macOS",
+      "version": "0.3.0",
+      "title": "macOS 0.3.0 — интерфейс AppKit и SwiftUI",
+      "summary": "Нативная боковая панель и панель инструментов, история реально полученных файлов, переходы между страницами и оформление macOS. Сохранились исходники для Intel.",
+      "assets": [
+        {
+          "name": "NuvioDrop-macOS-0.3.0-Intel-source.zip",
+          "bytes": 7069199,
+          "sha256": "ef5ea8cd704004d83800caa5b537e2c9bdfc00bc4237b319ae085765dc8bc056",
+          "source": "outputs/NuvioDrop-macOS-0.3.0-Intel-source.zip"
+        }
+      ]
+    },
+    {
+      "tag": "macos-v0.3.1",
+      "platform": "macOS",
+      "version": "0.3.1",
+      "title": "macOS 0.3.1 — исправленная иллюстрация",
+      "summary": "Согласно README этого выпуска, высота обрезки иллюстрации стала зависеть от ширины окна, чтобы телефон не вытягивался на небольшом экране. Сохранился комплект исходников для Intel.",
+      "assets": [
+        {
+          "name": "NuvioDrop-macOS-0.3.1-Intel-source.zip",
+          "bytes": 7069362,
+          "sha256": "c69001efaae8b9fd32d829ff508466a4b72af8d9faf87d3d0d206e7c0f9d476e",
+          "source": "outputs/NuvioDrop-macOS-0.3.1-Intel-source.zip"
+        }
+      ]
+    },
+    {
+      "tag": "android-v0.1.0",
+      "platform": "Android",
+      "version": "0.1.0",
+      "title": "Android 0.1.0",
+      "summary": "Первый сохранившийся Android APK. Версия 0.1.0 и versionCode 1 подтверждены AndroidManifest внутри APK.",
+      "assets": [
+        {
+          "name": "NuvioDrop-Android-0.1.0.apk",
+          "bytes": 328286,
+          "sha256": "163e8447cdd66da66249f3e1430b0161e4ebc16ed1e1c9af03514cc6c51f2dae",
+          "source": "outputs/NuvioDrop-Android-0.1.0.apk"
+        }
+      ]
+    },
+    {
+      "tag": "android-v0.1.1",
+      "platform": "Android",
+      "version": "0.1.1",
+      "title": "Android 0.1.1",
+      "summary": "Версия подтверждена AndroidManifest внутри APK через aapt. Сохранён исходный APK. Отдельный подробный changelog этого промежуточного выпуска не восстановлен.",
+      "assets": [
+        {
+          "name": "NuvioDrop-Android-0.1.1.apk",
+          "bytes": 2028252,
+          "sha256": "0082481374c936de436e41c19da01d832ab3c3e6ac93dd50f3fd75ae3bd7eb62",
+          "source": "outputs/NuvioDrop-Android-0.1.1.apk"
+        }
+      ]
+    },
+    {
+      "tag": "android-v0.1.2",
+      "platform": "Android",
+      "version": "0.1.2",
+      "title": "Android 0.1.2",
+      "summary": "Версия подтверждена AndroidManifest внутри APK через aapt. Сохранён исходный APK. Отдельный подробный changelog этого промежуточного выпуска не восстановлен.",
+      "assets": [
+        {
+          "name": "NuvioDrop-Android-0.1.2.apk",
+          "bytes": 2028252,
+          "sha256": "d2600e9ef6d4ada31daf3f96ef86e1c50915be4ab59cf5fa499b27005987b7e9",
+          "source": "outputs/NuvioDrop-Android-0.1.2.apk"
+        }
+      ]
+    },
+    {
+      "tag": "android-v0.1.3",
+      "platform": "Android",
+      "version": "0.1.3",
+      "title": "Android 0.1.3",
+      "summary": "Сохранены APK и соответствующий архив исходников: AndroidManifest в исходниках указывает 0.1.3 / versionCode 4.",
+      "assets": [
+        {
+          "name": "NuvioDrop-Android-0.1.3.apk",
+          "bytes": 2499422,
+          "sha256": "04b6df30a9ff7246fce21800f5a1ca68b976652b02eabe5c70e532aa2c52294b",
+          "source": "outputs/NuvioDrop-Android-0.1.3.apk"
+        },
+        {
+          "name": "NuvioDrop-Android-Source.zip",
+          "bytes": 1958464,
+          "sha256": "71c3398a8111fce9474419ff94b741121870f527169a4f828aea19d85cd472e0",
+          "source": "outputs/NuvioDrop-Android-Source.zip"
+        }
+      ]
+    },
+    {
+      "tag": "android-v0.1.4",
+      "platform": "Android",
+      "version": "0.1.4",
+      "title": "Android 0.1.4",
+      "summary": "Версия подтверждена AndroidManifest внутри APK через aapt. Сохранён исходный APK. Отдельный подробный changelog этого промежуточного выпуска не восстановлен.",
+      "assets": [
+        {
+          "name": "NuvioDrop-Android-0.1.4.apk",
+          "bytes": 2499422,
+          "sha256": "6586f30ffadea325417d36a143dd9327a50d558c3bee549745f01da10b0ea0f4",
+          "source": "outputs/NuvioDrop-Android-0.1.4.apk"
+        }
+      ]
+    },
+    {
+      "tag": "android-v0.2.0",
+      "platform": "Android",
+      "version": "0.2.0",
+      "title": "Android 0.2.0",
+      "summary": "Сохранён APK 0.2.0 / versionCode 6. Архив исходников дополнительно упакован из сохранившейся папки Android с таким же номером версии; это восстановленный снимок, а не прежний неизменённый ZIP.",
+      "assets": [
+        {
+          "name": "NuvioDrop-Android-0.2.0.apk",
+          "bytes": 2507614,
+          "sha256": "4fcc8555eb2e94a264cdb3c3e7cc5a41d9b68b422386ea5db6db4733132668bb",
+          "source": "outputs/NuvioDrop-Android-0.2.0.apk"
+        },
+        {
+          "name": "NuvioDrop-Android-0.2.0-source.zip",
+          "bytes": 531638,
+          "sha256": "854eb1fa604d666b8acec672da4768ea35e07f24bd0e5163f3906306aa05586a",
+          "source": "outputs/NuvioDrop-Android-0.2.0-source.zip"
+        }
+      ]
+    }
+  ]
+}
