@@ -1,2 +1,40 @@
+![NuvioDrop — Seamless. Simple. Wireless.](banner.svg)
+
 # NuvioDrop
-Wireless file transfer between iPhone, Android, Windows and macOS. Source code and recovered release history.
+
+Файлы между iPhone, Android, Windows и Mac по локальной сети. Выбираешь получателя, подтверждаешь передачу — NuvioDrop показывает анимацию и сохраняет оригинальные файлы.
+
+**[Все версии](https://github.com/yogitomymmc/NuvioDrop/releases)** · **[История разработки](docs/history/HISTORY.md)** · **[Сообщить об ошибке](https://github.com/yogitomymmc/NuvioDrop/issues)**
+
+## От первых сборок до сегодняшней версии
+
+Этот репозиторий сохраняет историю NuvioDrop: ранний приёмник WPF, SwiftUI-клиент для iPhone, первые APK, приёмник для Ventura, интерфейс WinUI и отправку через левый край экрана.
+
+В архиве — **24 карточки выпусков и 51 файл**. Номера подтверждены метаданными сохранившихся файлов. Старые даты публикации не выдумывались. IPA и DMG, которых нет в локальном архиве, не реконструировались. Бинарные файлы доступны в Releases; контрольные суммы приведены в описаниях и [SHA256SUMS.txt](docs/history/SHA256SUMS.txt).
+
+| Платформа | Последний сохранившийся выпуск | Скачать | Исходники |
+| --- | --- | --- | --- |
+| Windows x64 | 0.9.3 · WinUI и парящая зона отправки | [Portable](https://github.com/yogitomymmc/NuvioDrop/releases/tag/windows-v0.9.3) | [windows](windows) |
+| iOS | 0.8.1 · SwiftUI | [Комплект для Xcode](https://github.com/yogitomymmc/NuvioDrop/releases/tag/ios-v0.8.1) | [ios](ios) |
+| macOS Intel | 0.3.1 · Ventura, AppKit и SwiftUI | [Комплект сборки](https://github.com/yogitomymmc/NuvioDrop/releases/tag/macos-v0.3.1) | [macos](macos) |
+| Android | 0.2.0 | [APK](https://github.com/yogitomymmc/NuvioDrop/releases/tag/android-v0.2.0) | [android](android) |
+
+## Передача
+
+Оба устройства должны находиться в одной локальной сети. На компьютере запусти NuvioDrop и включи приём. На телефоне выбери файлы, найди компьютер и при первом соединении сверь код. Wi-Fi-передача требует подтверждения на получателе. Режим поблизости использует BLE для оценки близости сопряжённого телефона; сами файлы передаются по локальной сети.
+
+Для отправки с компьютера открой на телефоне **Receive files → Ready to receive**. На Windows можно перетащить файлы из Проводника или с рабочего стола к левому краю монитора и отпустить в карточку NuvioDrop. При одном готовом телефоне предложение отправится автоматически; при нескольких появится выбор.
+
+## Сборка
+
+[Windows](windows/WinUI/README.md) · [iPhone](ios/README.md) · [macOS](macos/README.md) · [Android](android/README.md)
+
+В дереве проекта находятся последние сохранившиеся исходники каждой платформы. Для конкретного старого выпуска используй именованный source-архив в соответствующем релизе. Теги восстановленного архива указывают на каталог истории в ветке archive/releases; автоматически создаваемый GitHub архив Source code у этих тегов содержит каталог, а не заново созданные исходники старой версии.
+
+## Участие
+
+Для ошибки укажи версии ОС и NuvioDrop, направление передачи и шаг, на котором она остановилась. Для изменений приложи описание и результат проверки.
+
+Первоначальный репозиторий — [yogitomymmx/NuvioDrop](https://github.com/yogitomymmx/NuvioDrop). Это новый публичный дом проекта и восстановленный архив выпусков. В разработке и подготовке документации помогал [OpenAI Codex](https://openai.com/codex/).
+
+NuvioDrop — самостоятельный проект. Сведения о сторонних компонентах находятся в исходниках платформ.

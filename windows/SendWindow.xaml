@@ -1,0 +1,98 @@
+<Window x:Class="NuvioDrop.Windows.SendWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="NuvioDrop" Width="560" Height="525" MinWidth="420" MinHeight="460"
+        WindowStartupLocation="CenterScreen" WindowStyle="None" ResizeMode="NoResize"
+        AllowsTransparency="True" Background="Transparent" ShowInTaskbar="False" FontFamily="Segoe UI">
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Foreground" Value="#F6F7FC"/>
+            <Setter Property="Background" Value="#38383D"/>
+            <Setter Property="Padding" Value="17,10"/>
+            <Setter Property="Margin" Value="4"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="Surface" Background="{TemplateBinding Background}" CornerRadius="21"
+                                BorderBrush="#40FFFFFF" BorderThickness="1" Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Surface" Property="BorderBrush" Value="#A0FFFFFF"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="Surface" Property="Opacity" Value=".48"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <LinearGradientBrush x:Key="SendBlue" StartPoint="0,0" EndPoint="0,1">
+            <GradientStop Color="#43B8F4" Offset="0"/>
+            <GradientStop Color="#1479D7" Offset=".55"/>
+            <GradientStop Color="#0E64BF" Offset="1"/>
+        </LinearGradientBrush>
+        <Style TargetType="ListBox">
+            <Setter Property="Background" Value="#29292D"/>
+            <Setter Property="BorderBrush" Value="#37FFFFFF"/>
+            <Setter Property="Foreground" Value="#F6F7FC"/>
+            <Setter Property="Padding" Value="8"/>
+            <Setter Property="ScrollViewer.HorizontalScrollBarVisibility" Value="Disabled"/>
+        </Style>
+    </Window.Resources>
+    <Border Background="#212122" CornerRadius="24" BorderBrush="#494950" BorderThickness="1" Padding="25,22">
+        <Grid TextElement.Foreground="#F6F7FC">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <DockPanel LastChildFill="True" MouseLeftButtonDown="DragHeader">
+                <Button DockPanel.Dock="Right" Content="✕" AutomationProperties.Name="Close" Click="CloseWindow"
+                        Padding="11,5" Margin="8,0,0,0"/>
+                <StackPanel>
+                    <TextBlock Text="Welcome to NuvioDrop!" FontSize="20" FontWeight="SemiBold"/>
+                    <TextBlock Text="Send files to your phone" Foreground="#A9A9B4" Margin="0,3,0,0"/>
+                </StackPanel>
+            </DockPanel>
+            <StackPanel x:Name="Selection" Grid.Row="1" VerticalAlignment="Center">
+                <TextBlock x:Name="FileCount" FontSize="29" FontWeight="SemiBold" HorizontalAlignment="Center"/>
+                <TextBlock x:Name="FileSize" Foreground="#AAABB4" Margin="0,5,0,9" HorizontalAlignment="Center"/>
+                <ListBox x:Name="Files" MaxHeight="153" DisplayMemberPath="Name" Visibility="Collapsed"/>
+                <WrapPanel HorizontalAlignment="Center" Margin="0,12,0,0">
+                    <Button Click="SelectFiles">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE8B7;" Margin="0,0,7,0" FontFamily="Segoe MDL2 Assets"/>
+                            <TextBlock Text="Select files"/>
+                        </StackPanel>
+                    </Button>
+                    <Button x:Name="Remove" Content="Remove selected" Click="RemoveFile"/>
+                    <Button x:Name="Choose" Click="ChoosePhone" Background="{StaticResource SendBlue}">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE724;" Margin="0,0,7,0" FontFamily="Segoe MDL2 Assets"/>
+                            <TextBlock Text="Send to phone"/>
+                        </StackPanel>
+                    </Button>
+                </WrapPanel>
+            </StackPanel>
+            <StackPanel x:Name="ChooseDevice" Grid.Row="1" VerticalAlignment="Center" Visibility="Collapsed">
+                <TextBlock Text="Choose your phone" FontSize="29" FontWeight="SemiBold" HorizontalAlignment="Center"/>
+                <TextBlock Text="Open Receive files on your paired phone and select this PC."
+                           Foreground="#AAABB4" TextWrapping="Wrap" TextAlignment="Center" Margin="0,8,0,12"/>
+                <ListBox x:Name="Phones" DisplayMemberPath="Name" Height="122" SelectionChanged="PhoneChanged"/>
+                <WrapPanel HorizontalAlignment="Center" Margin="0,12,0,0">
+                    <Button Content="Back" Click="Back"/>
+                    <Button x:Name="Send" Content="Send files" Click="SendFiles" Background="{StaticResource SendBlue}"/>
+                </WrapPanel>
+            </StackPanel>
+            <StackPanel x:Name="Waiting" Grid.Row="1" VerticalAlignment="Center" Visibility="Collapsed">
+                <TextBlock x:Name="WaitingTitle" FontSize="26" FontWeight="SemiBold" HorizontalAlignment="Center"/>
+                <TextBlock x:Name="WaitingDetail" Foreground="#AAABB4" TextAlignment="Center" TextWrapping="Wrap" Margin="0,7,0,13"/>
+                <Button Content="Cancel" Click="Cancel" HorizontalAlignment="Center"/>
+            </StackPanel>
+            <TextBlock x:Name="Status" Grid.Row="2" Foreground="#B8CBDE" TextAlignment="Center" TextWrapping="Wrap"/>
+        </Grid>
+    </Border>
+</Window>

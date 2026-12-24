@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <OutputType>WinExe</OutputType>
+    <Nullable>enable</Nullable>
+    <Product>NuvioDrop for Windows</Product>
+    <Version>0.8.0</Version>
+  </PropertyGroup>
+  <ItemGroup><Resource Include="Laptop.png"/></ItemGroup>  <ItemGroup>
+    <Compile Remove="WinUI/**/*.cs"/>
+    <Page Remove="WinUI/**/*.xaml"/>
+    <ApplicationDefinition Remove="WinUI/**/*.xaml"/>
+    <Compile Remove="SetupUI/**/*.cs"/>
+    <Page Remove="SetupUI/**/*.xaml"/>
+    <ApplicationDefinition Remove="SetupUI/**/*.xaml"/>
+    <FrameworkReference Include="Microsoft.AspNetCore.App"/>
+    <PackageReference Include="QRCoder" Version="1.7.0"/>
+  </ItemGroup>
+</Project>
+

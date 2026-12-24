@@ -1,0 +1,16 @@
+**/bin/
+**/obj/
+**/Builds/
+**/__pycache__/
+.DS_Store
+*.apk
+*.ipa
+*.dmg
+*.zip
+*.pdb
+*.log
+*.jks
+*.keystore
+*.pfx
+*.p12
+.env

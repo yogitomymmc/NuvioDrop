@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">NuvioDrop</title><desc id="desc">Seamless. Simple. Wireless. Four photo tiles fly into a circle of light.</desc>
+<defs>
+ <radialGradient id="light"><stop stop-color="#fffadf"/><stop offset=".09" stop-color="#ffbf64"/><stop offset=".24" stop-color="#ff5833" stop-opacity=".85"/><stop offset=".6" stop-color="#ba2043" stop-opacity=".27"/><stop offset="1" stop-color="#221336" stop-opacity="0"/></radialGradient>
+ <linearGradient id="bg" x2="1" y2=".38"><stop stop-color="#111725"/><stop offset="1" stop-color="#090912"/></linearGradient>
+ <linearGradient id="line" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".22" stop-color="#ff942f"/><stop offset=".61" stop-color="#fc341c" stop-opacity=".44"/><stop offset="1" stop-color="#ff3024" stop-opacity="0"/></linearGradient>
+ <linearGradient id="veil" x2=".3" y2="1"><stop stop-color="white" stop-opacity=".05"/><stop offset="1" stop-color="white" stop-opacity=".65"/></linearGradient>
+ <g id="tile">
+  <rect x="-2" y="-2" width="84" height="84" rx="19" fill="white"/><rect width="80" height="80" rx="17"/>
+  <rect width="80" height="80" rx="17" fill="url(#veil)"/>
+  <circle cx="54" cy="21" r="10" fill="#ffefcb"/>
+  <path d="M0 56Q17 22 38 44T80 36V63Q80 80 63 80H17Q0 80 0 63" fill="#232558" opacity=".58"/>
+  <path d="M0 59Q16 72 43 55T80 57V63Q80 80 63 80H17Q0 80 0 63" fill="#111631" opacity=".79"/>
+ </g>
+</defs>
+<rect width="1200" height="340" fill="url(#bg)" rx="28"/>
+<ellipse cx="903" cy="0" rx="390" ry="335" fill="url(#light)"/>
+<g fill="none" stroke="url(#line)" stroke-width="2">
+ <path d="M894 0Q807 26 749 116T695 339"/><path d="M914 0Q1070 60 1130 315"/>
+ <path d="M904 0Q908 85 864 180T830 313" opacity=".5"/>
+</g>
+<g fill="#ffc48b"><circle cx="844" cy="104" r="2"/><circle cx="962" cy="87" r="2"/><circle cx="980" cy="138" r="1"/><circle cx="894" cy="177" r="1.5"/><circle cx="797" cy="215" r="2"/></g>
+<use href="#tile" transform="translate(882 43) rotate(9) scale(.36)" fill="#fa6659"/>
+<use href="#tile" transform="translate(805 124) rotate(-13) scale(.63)" fill="#558bff"/>
+<g transform="translate(935 144) rotate(11) scale(.84)"><use href="#tile" fill="#854bea"/><circle cx="40" cy="40" r="19" fill="#1b1234" opacity=".64"/><path d="M35 30L50 40L35 50Z" fill="white"/></g>
+<use href="#tile" transform="translate(1026 222) rotate(16)" fill="#05bfb6"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif"><text x="74" y="106" fill="#8bcaff" font-size="17" font-weight="600" letter-spacing="4">iPHONE   →   WINDOWS</text>
+<text x="68" y="200" fill="#f7f9ff" font-size="92" font-weight="700" letter-spacing="-5">NuvioDrop</text>
+<text x="74" y="254" font-size="28" fill="#bec9de">Seamless. Simple. Wireless.</text></g>
+</svg>

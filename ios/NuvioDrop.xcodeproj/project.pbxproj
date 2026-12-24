@@ -1,0 +1,45 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+ AAAAAAAAAAAAAAAAAAAAAA1A = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Inbox.swift; sourceTree = "<group>"; };
+ AAAAAAAAAAAAAAAAAAAAAA2A = { isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA1A; };
+ AAAAAAAAAAAAAAAAAAAAAA19 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scan.swift; sourceTree = "<group>"; };
+ AAAAAAAAAAAAAAAAAAAAAA29 = { isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA19; };
+ AAAAAAAAAAAAAAAAAAAAAA18 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sender.swift; sourceTree = "<group>"; };
+ AAAAAAAAAAAAAAAAAAAAAA28 = { isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA18; };
+ AAAAAAAAAAAAAAAAAAAAAA17 = { isa = PBXFileReference; lastKnownFileType = image.png; path = TransferIcons.png; sourceTree = "<group>"; };
+ AAAAAAAAAAAAAAAAAAAAAA27 = { isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA17; };
+ AAAAAAAAAAAAAAAAAAAAAA16 = { isa = PBXFileReference; lastKnownFileType = image.png; path = Laptop.png; sourceTree = "<group>"; };
+ AAAAAAAAAAAAAAAAAAAAAA26 = { isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA16; };
+ AAAAAAAAAAAAAAAAAAAAAA10 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NuvioDropApp.swift; sourceTree = "<group>"; };
+ AAAAAAAAAAAAAAAAAAAAAA20 = { isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA10; };
+ AAAAAAAAAAAAAAAAAAAAAA11 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Discovery.swift; sourceTree = "<group>"; };
+ AAAAAAAAAAAAAAAAAAAAAA21 = { isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA11; };
+ AAAAAAAAAAAAAAAAAAAAAA12 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Nearby.swift; sourceTree = "<group>"; };
+ AAAAAAAAAAAAAAAAAAAAAA22 = { isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA12; };
+ AAAAAAAAAAAAAAAAAAAAAA13 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Media.swift; sourceTree = "<group>"; };
+ AAAAAAAAAAAAAAAAAAAAAA23 = { isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA13; };
+ AAAAAAAAAAAAAAAAAAAAAA14 = { isa = PBXFileReference; lastKnownFileType = image.png; path = Nearby.png; sourceTree = "<group>"; };
+ AAAAAAAAAAAAAAAAAAAAAA24 = { isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA14; };
+ AAAAAAAAAAAAAAAAAAAAAAA1 = { isa = PBXProject; buildConfigurationList = AAAAAAAAAAAAAAAAAAAAAA30; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; knownRegions = (en, Base); mainGroup = AAAAAAAAAAAAAAAAAAAAAAA2; productRefGroup = AAAAAAAAAAAAAAAAAAAAAAA4; projectDirPath = ""; projectRoot = ""; targets = (AAAAAAAAAAAAAAAAAAAAAAA5,); };
+ AAAAAAAAAAAAAAAAAAAAAAA2 = { isa = PBXGroup; children = (AAAAAAAAAAAAAAAAAAAAAAA3, AAAAAAAAAAAAAAAAAAAAAAA4,); sourceTree = "<group>"; };
+ AAAAAAAAAAAAAAAAAAAAAAA3 = { isa = PBXGroup; children = (AAAAAAAAAAAAAAAAAAAAAA10, AAAAAAAAAAAAAAAAAAAAAA11, AAAAAAAAAAAAAAAAAAAAAA19, AAAAAAAAAAAAAAAAAAAAAA18, AAAAAAAAAAAAAAAAAAAAAA1A, AAAAAAAAAAAAAAAAAAAAAA12, AAAAAAAAAAAAAAAAAAAAAA13, AAAAAAAAAAAAAAAAAAAAAA14, AAAAAAAAAAAAAAAAAAAAAA16, AAAAAAAAAAAAAAAAAAAAAA17, AAAAAAAAAAAAAAAAAAAAAA15,); path = NuvioDrop; sourceTree = "<group>"; };
+ AAAAAAAAAAAAAAAAAAAAAAA4 = { isa = PBXGroup; children = (AAAAAAAAAAAAAAAAAAAAAAA6,); name = Products; sourceTree = "<group>"; };
+ AAAAAAAAAAAAAAAAAAAAAA15 = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+ AAAAAAAAAAAAAAAAAAAAAAA5 = { isa = PBXNativeTarget; buildConfigurationList = AAAAAAAAAAAAAAAAAAAAAA31; buildPhases = (AAAAAAAAAAAAAAAAAAAAAAA7, AAAAAAAAAAAAAAAAAAAAAAA8, AAAAAAAAAAAAAAAAAAAAAAA9,); buildRules = (); dependencies = (); name = NuvioDrop; productName = NuvioDrop; productReference = AAAAAAAAAAAAAAAAAAAAAAA6; productType = "com.apple.product-type.application"; };
+ AAAAAAAAAAAAAAAAAAAAAAA6 = { isa = PBXFileReference; explicitFileType = wrapper.application; path = NuvioDrop.app; sourceTree = BUILT_PRODUCTS_DIR; };
+ AAAAAAAAAAAAAAAAAAAAAAA7 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (AAAAAAAAAAAAAAAAAAAAAA20, AAAAAAAAAAAAAAAAAAAAAA21, AAAAAAAAAAAAAAAAAAAAAA29, AAAAAAAAAAAAAAAAAAAAAA28, AAAAAAAAAAAAAAAAAAAAAA2A, AAAAAAAAAAAAAAAAAAAAAA22, AAAAAAAAAAAAAAAAAAAAAA23,); runOnlyForDeploymentPostprocessing = 0; };
+ AAAAAAAAAAAAAAAAAAAAAAA8 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+ AAAAAAAAAAAAAAAAAAAAAAA9 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (AAAAAAAAAAAAAAAAAAAAAA24, AAAAAAAAAAAAAAAAAAAAAA26, AAAAAAAAAAAAAAAAAAAAAA27,); runOnlyForDeploymentPostprocessing = 0; };
+ AAAAAAAAAAAAAAAAAAAAAA30 = { isa = XCConfigurationList; buildConfigurations = (AAAAAAAAAAAAAAAAAAAAAA40, AAAAAAAAAAAAAAAAAAAAAA41,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+ AAAAAAAAAAAAAAAAAAAAAA40 = { isa = XCBuildConfiguration; name = Debug; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.0; CLANG_ENABLE_MODULES = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; };
+ AAAAAAAAAAAAAAAAAAAAAA41 = { isa = XCBuildConfiguration; name = Release; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.0; CLANG_ENABLE_MODULES = YES; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; };
+ AAAAAAAAAAAAAAAAAAAAAA31 = { isa = XCConfigurationList; buildConfigurations = (AAAAAAAAAAAAAAAAAAAAAA42, AAAAAAAAAAAAAAAAAAAAAA43,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+ AAAAAAAAAAAAAAAAAAAAAA42 = { isa = XCBuildConfiguration; name = Debug; buildSettings = { PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = com.example.NuvioDrop; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = NuvioDrop/Info.plist; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; TARGETED_DEVICE_FAMILY = 1; SWIFT_VERSION = 5.0; CODE_SIGN_STYLE = Automatic; MARKETING_VERSION = 0.8.1; CURRENT_PROJECT_VERSION = 5; }; };
+ AAAAAAAAAAAAAAAAAAAAAA43 = { isa = XCBuildConfiguration; name = Release; buildSettings = { PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = com.example.NuvioDrop; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = NuvioDrop/Info.plist; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; TARGETED_DEVICE_FAMILY = 1; SWIFT_VERSION = 5.0; CODE_SIGN_STYLE = Automatic; MARKETING_VERSION = 0.8.1; CURRENT_PROJECT_VERSION = 5; }; };
+ };
+ rootObject = AAAAAAAAAAAAAAAAAAAAAAA1;
+}

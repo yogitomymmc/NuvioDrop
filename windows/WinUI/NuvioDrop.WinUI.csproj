@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.19041.0</TargetPlatformMinVersion>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseWinUI>true</UseWinUI>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <WindowsAppSdkBootstrapInitialize>false</WindowsAppSdkBootstrapInitialize>
+    <WindowsAppSDKDeploymentManagerInitialize>false</WindowsAppSDKDeploymentManagerInitialize>
+    <SelfContained>false</SelfContained>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>NuvioDrop</AssemblyName>
+    <RootNamespace>NuvioDrop.Desktop</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>0.9.3</Version>
+    <ApplicationIcon>Assets/NuvioDrop.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.8.251106002"/>
+    <PackageReference Include="QRCoder" Version="1.7.0"/>
+    <FrameworkReference Include="Microsoft.AspNetCore.App"/>
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App.WindowsForms"/>
+    <Compile Include="../Receiver.cs;../Outbox.cs;../TransferSession.cs;../FileFormats.cs;../PairStore.cs;../Bonjour.cs;../DiscoveryResponder.cs;../Proximity.cs;../FolderSettings.cs;../ReceiverTest.cs" Link="Core/%(Filename)%(Extension)"/>
+    <Content Update="Assets/TransferHero.png" CopyToOutputDirectory="PreserveNewest"/>
+  </ItemGroup>
+  <Target Name="PublishNuvioXamlResources" AfterTargets="Publish">
+    <ItemGroup><NuvioXamlResource Include="$(TargetDir)*.xbf;$(TargetDir)$(AssemblyName).pri"/></ItemGroup>
+    <Copy SourceFiles="@(NuvioXamlResource)" DestinationFolder="$(PublishDir)" SkipUnchangedFiles="true"/>
+  </Target>
+</Project>

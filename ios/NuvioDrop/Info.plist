@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>NSBonjourServices</key><array><string>_nuviodrop._tcp</string></array>
+<key>NSLocalNetworkUsageDescription</key><string>Find computers running NuvioDrop on your Wi-Fi network.</string>
+<key>NSBluetoothAlwaysUsageDescription</key><string>Check whether Bluetooth is available for nearby discovery.</string>
+<key>NSCameraUsageDescription</key><string>Scan the QR code on your PC to verify the local connection.</string>
+<key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
+<key>UIFileSharingEnabled</key><true/>
+<key>LSSupportsOpeningDocumentsInPlace</key><true/>
+</dict></plist>
